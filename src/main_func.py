@@ -26,6 +26,7 @@ class Category:
         Category.total_categories += 1
         Category.total_products_across_categories += len(self.products)
 
+
     def add_product(self, product: Product) -> None:
         # Добавление товара в конкретную категорию через экземпляр self
         self.products.append(product)
